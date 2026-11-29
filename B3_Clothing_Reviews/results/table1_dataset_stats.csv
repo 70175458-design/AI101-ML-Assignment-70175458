@@ -1,0 +1,9 @@
+Property,Value
+Samples (after cleaning),22641
+Features (numeric / categorical / text),3 / 3 / 1
+Target: classes,1 to 5 stars
+"Class distribution (1/2/3/4/5, %)",3.6 / 6.8 / 12.5 / 21.7 / 55.4
+"Missing values (%, before cleaning)",2.5
+"Text length (words, mean +- sd)",63.1 +- 29.1
+Vocabulary size (train),12612
+Train / validation / test,15848 / 3396 / 3397
