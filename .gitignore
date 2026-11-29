@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Secrets (never commit these)
+.env
+kaggle.json
+*.key
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Generated archives (the notebook zips figures/ for download)
+figures.zip
+*.zip
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+
+# Model checkpoints and Hugging Face caches
+*.pt
+*.pth
+*.bin
+*.safetensors
+.cache/
+huggingface/
