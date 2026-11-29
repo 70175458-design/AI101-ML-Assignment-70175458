@@ -1,0 +1,8 @@
+Property,Value
+Train / validation / test (articles),20000 / 1000 / 1000
+"Article length (tokens, mean / median / p95)",445.6 / 354 / 1101
+"Summary length (tokens, mean / median / p95)",24.4 / 24 / 34
+Compression ratio (mean),0.102
+Novel bigrams in summaries (%),81.4
+"Vocabulary (train, full / capped)",85262 / 20000
+Test OOV rate (%),3.01

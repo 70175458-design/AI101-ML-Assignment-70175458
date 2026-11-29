@@ -1,0 +1,3 @@
+Model,Settings
+Model 1 (GRU + attention),"BiGRU encoder, GRU decoder, Bahdanau attention; embedding 256, hidden 256, dropout 0.3; vocab 20000; article 400 tokens, summary 40 tokens; Adam lr 0.001, batch 64, grad clip 1.0; max 15 epochs, early stopping patience 2 on val loss (best epoch 5); teacher forcing; greedy decoding"
+Model 2 (T5-small),"t5-small; input 512 tokens, output 64 tokens; AdamW lr 0.0003, batch 16, 3 epochs, fp32; beam search 4 beams, no_repeat_ngram_size=3"
