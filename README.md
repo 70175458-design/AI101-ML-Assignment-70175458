@@ -4,7 +4,7 @@
 **Course:** AI-101 Introduction to Artificial Intelligence, Department of Intelligent Systems, The University of Lahore
 **Instructor:** Dr. Muhammad Awais, AI Architect
 
-This repository holds three machine-learning tasks. Each task has its own folder with a Google Colab notebook, the figures and tables it produces, and its own `requirements.txt`.
+This repository holds three machine-learning tasks. Each task has its own folder with a Google Colab notebook, the figures and tables it produces, a `requirements.txt` and an AI disclosure file.
 
 | Task | Problem | Type | Dataset | Best model | Headline result (test set) |
 |---|---|---|---|---|---|
@@ -15,32 +15,30 @@ This repository holds three machine-learning tasks. Each task has its own folder
 ## Repository layout
 
 ```
-.
-├── README.md                    # this file
-├── A2_Concrete_Strength/
+AI101-ML-Assignment-70175458/
+├── README.md                          <- this file (covers all three tasks)
+├── A2_Concrete_Strength/              <- Task A2
 │   ├── A2_notebook.ipynb
 │   ├── figures/
 │   ├── requirements.txt
-│   ├── .gitignore
-│   ├── README.md
 │   └── AI_DISCLOSURE.md
-├── B3_Clothing_Reviews/
+├── B3_Clothing_Reviews/               <- Task B3
 │   ├── B3_notebook.ipynb
 │   ├── figures/
-│   ├── results/                 # result tables (CSV)
+│   ├── results/
 │   ├── requirements.txt
-│   ├── .gitignore
-│   ├── README.md
 │   └── AI_DISCLOSURE.md
-└── C2_XSum_Summarisation/
-    ├── C2_notebook.ipynb
-    ├── figures/                 # figures, tables, example summaries
-    ├── report/                  # 2-page report (PDF + LaTeX source)
-    ├── requirements.txt
-    ├── .gitignore
-    ├── README.md
-    └── AI_DISCLOSURE.md
+├── C3 image captioning/               <- Task C2 (XSum summarisation) files
+│   ├── C2_notebook.ipynb
+│   ├── figures/
+│   ├── C2_Summarisation_Report.pdf    <- 2-page report
+│   ├── C2_Summarisation_Report.tex
+│   ├── requirements.txt
+│   └── AI_DISCLOSURE.md
+└── .gitignore
 ```
+
+Note: the folder `C3 image captioning` contains the files of **Task C2** (text summarisation on XSum), not an image-captioning task.
 
 ## Task A2: Concrete compressive strength (regression)
 
@@ -58,7 +56,7 @@ This repository holds three machine-learning tasks. Each task has its own folder
 
 - **Data:** `EdinburghNLP/xsum`, 20,000 train / 1,000 validation / 1,000 test articles sampled from the official splits.
 - **Method:** Lead-1 baseline, a BiGRU encoder-decoder with attention trained from scratch (Model 1), and a fine-tuned `t5-small` (Model 2, beam search with 4 beams). Evaluated with ROUGE-1/2/L.
-- **Result:** T5-small scored 31.20 / 10.08 / 24.20, against 19.92 / 4.25 / 16.27 for the GRU model and 16.07 / 1.51 / 11.85 for Lead-1. In a manual check of 20 T5 summaries, 18 contained at least one unsupported fact, so ROUGE alone does not show how faithful the summaries are. The 2-page report is in `C2_XSum_Summarisation/report/`.
+- **Result:** T5-small scored 31.20 / 10.08 / 24.20, against 19.92 / 4.25 / 16.27 for the GRU model and 16.07 / 1.51 / 11.85 for Lead-1. In a manual check of 20 T5 summaries, 18 contained at least one unsupported fact, so ROUGE alone does not show how faithful the summaries are. The 2-page report is in the `C3 image captioning` folder.
 
 ## How to run
 
@@ -69,7 +67,7 @@ This repository holds three machine-learning tasks. Each task has its own folder
 
 **Locally:**
 ```bash
-cd <task folder>                # for example A2_Concrete_Strength
+cd <task folder>                # for example A2_Concrete_Strength (use quotes if the name has spaces)
 python -m venv .venv
 source .venv/bin/activate       # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -85,4 +83,4 @@ Some cells use `google.colab.files` (zip and download results, or Kaggle fallbac
 
 ## AI use
 
-AI assistance is declared per task in `A2_Concrete_Strength/AI_DISCLOSURE.md`, `B3_Clothing_Reviews/AI_DISCLOSURE.md` and `C2_XSum_Summarisation/AI_DISCLOSURE.md`.
+AI assistance is declared per task in `A2_Concrete_Strength/AI_DISCLOSURE.md`, `B3_Clothing_Reviews/AI_DISCLOSURE.md` and `C3 image captioning/AI_DISCLOSURE.md`.
