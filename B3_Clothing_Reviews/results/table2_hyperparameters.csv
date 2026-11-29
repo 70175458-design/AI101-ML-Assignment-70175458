@@ -1,0 +1,7 @@
+Model,Class weight,Search space,Selected,Val Macro-F1
+Random Forest,none,"{'n_estimators': [200], 'max_depth': [None, 40]}","{'max_depth': None, 'n_estimators': 200}",0.2170041575327179
+Random Forest,balanced,"{'n_estimators': [200], 'max_depth': [None, 40]}","{'max_depth': 40, 'n_estimators': 200}",0.34877644890928455
+Logistic Regression,none,"{'C': [0.1, 1, 10]}",{'C': 10},0.4450501388076756
+Logistic Regression,balanced,"{'C': [0.1, 1, 10]}",{'C': 1},0.47429691108255734
+Linear SVM,none,"{'C': [0.01, 0.1, 1]}",{'C': 1},0.4368081607053309
+Linear SVM,balanced,"{'C': [0.01, 0.1, 1]}",{'C': 0.1},0.47638608035299423
