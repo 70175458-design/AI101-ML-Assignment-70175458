@@ -1,0 +1,11 @@
+# Versions printed by the notebook run (Colab, Tesla T4)
+torch==2.14.1
+transformers==5.22.1
+datasets
+rouge_score
+sentencepiece
+numpy
+pandas
+matplotlib>=3.8
+seaborn>=0.13
+jupyter
